@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz App Micro Project</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="quiz-container">
+
+    <!-- Instructions Screen -->
+    <div id="instructions">
+        <h2>Quiz Instructions</h2>
+        <ul>
+            <li>Each question has only one correct answer</li>
+            <li>You must select an option to continue</li>
+            <li>No negative marking</li>
+        </ul>
+        <button id="startBtn">Start Quiz</button>
+    </div>
+
+    <!-- Quiz Screen -->
+    <div id="quiz" class="hidden">
+        <div class="progress">
+            Question <span id="currentQ">1</span> / <span id="totalQ">0</span>
+        </div>
+
+        <h3 id="questionText"></h3>
+
+        <div id="options"></div>
+
+        <p id="message" class="message"></p>
+
+        <button id="nextBtn" disabled>Save and Next</button>
+    </div>
+
+    <!-- Result Screen -->
+    <div id="result" class="hidden">
+        <h2>Quiz Result</h2>
+        <p>Total Score: <span id="score"></span></p>
+        <p>Correct Answers: <span id="correct"></span></p>
+        <p>Incorrect Answers: <span id="incorrect"></span></p>
+        <p>Status: <strong id="status"></strong></p>
+        <button id="restartBtn">Restart Quiz</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
